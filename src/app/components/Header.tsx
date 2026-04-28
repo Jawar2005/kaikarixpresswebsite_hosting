@@ -185,10 +185,10 @@ export function Header() {
               <Link to="/" className="flex items-center gap-2">
                 <ImageWithFallback src={logoImg} alt="Karixpress" className="h-8 w-auto object-contain sm:h-9" />
                 <div className="hidden sm:block">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#15803d]">Karixpress</p>
+                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#15803d]">KaiKarixpress</p>
                   <div className="flex items-center gap-1.5 text-xs font-semibold text-gray-900">
                     <Clock3 size={12} className="text-[#22c55e]" />
-                    <span>10 minutes</span>
+                    <span>19 minutes</span>
                   </div>
                 </div>
               </Link>
